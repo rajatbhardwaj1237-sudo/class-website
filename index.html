@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajat | Web Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Rajat, a professional web developer specializing in modern, responsive, and aesthetic web applications.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-mode">
+    <header id="header">
+        <nav class="container">
+            <div class="logo">Rajat<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Toggle Theme">
+                <i data-lucide="sun" class="sun-icon"></i>
+                <i data-lucide="moon" class="moon-icon"></i>
+            </button>
+            <div class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="sub-title">Hi, I'm Rajat</h2>
+                    <h1 class="main-title">Crafting Digital <br><span class="highlight">Experiences</span></h1>
+                    <p class="description">I'm a passionate Web Developer specialized in building high-performance, aesthetic, and user-centric web applications.</p>
+                    <div class="cta-btns">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I am a web developer who loves turning complex problems into simple, beautiful, and intuitive designs. My goal is to create products that not only look great but also provide a seamless user experience.</p>
+                        <p>With a strong foundation in modern web technologies, I focus on writing clean, maintainable code and staying up-to-date with the latest industry trends.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <h3>2+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>20+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i data-lucide="code-2"></i>
+                        <span>Frontend</span>
+                    </div>
+                    <div class="skill-item">
+                        <i data-lucide="server"></i>
+                        <span>Backend</span>
+                    </div>
+                    <div class="skill-item">
+                        <i data-lucide="layout"></i>
+                        <span>UI/UX Design</span>
+                    </div>
+                    <div class="skill-item">
+                        <i data-lucide="database"></i>
+                        <span>Databases</span>
+                    </div>
+                    <div class="skill-item">
+                        <i data-lucide="github"></i>
+                        <span>Version Control</span>
+                    </div>
+                    <div class="skill-item">
+                        <i data-lucide="zap"></i>
+                        <span>Performance</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <!-- Placeholder image logic -->
+                            <div class="project-overlay">
+                                <a href="#" class="btn-icon"><i data-lucide="external-link"></i></a>
+                                <a href="#" class="btn-icon"><i data-lucide="github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>E-Commerce Platform</h3>
+                            <p>A full-featured shopping experience with real-time updates.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="#" class="btn-icon"><i data-lucide="external-link"></i></a>
+                                <a href="#" class="btn-icon"><i data-lucide="github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Task Manager AI</h3>
+                            <p>Smart productivity tool with AI-driven task prioritization.</p>
+                            <div class="project-tags">
+                                <span>Next.js</span>
+                                <span>OpenAI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <p>Interested in working together? Drop me a message!</p>
+                        <div class="contact-links">
+                            <a href="mailto:rajat@example.com"><i data-lucide="mail"></i> rajat@example.com</a>
+                            <a href="#"><i data-lucide="linkedin"></i> rajat-dev</a>
+                            <a href="#"><i data-lucide="twitter"></i> @rajat_web</a>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Rajat. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
